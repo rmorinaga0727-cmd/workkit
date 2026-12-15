@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://workplus-kit.pages.dev/sitemap.xml
